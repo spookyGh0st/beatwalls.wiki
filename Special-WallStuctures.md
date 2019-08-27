@@ -2,7 +2,11 @@ These are special Structures hardcoded in the program, which allow cooler and mo
 
 * Helix
 * FastHelix
-* EmptHeli
-* RandomNoise
-* RandomLines
+* EmptHelix
+* RandomNoise -- Intesity -- 
+
+* BroadRandomNoise -- Intesity --
+
+
+* RandomLines -- amount intensity --
 * Text
