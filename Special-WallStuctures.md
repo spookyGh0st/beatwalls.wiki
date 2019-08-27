@@ -9,4 +9,8 @@ These are special Structures hardcoded in the program, which allow cooler and mo
 
 
 * RandomLines -- amount intensity --
+
+* RandomSideLines -- amount intensity --
+
+* RandomBox -- duration --
 * Text
