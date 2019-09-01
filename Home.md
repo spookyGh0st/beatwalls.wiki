@@ -1,8 +1,8 @@
-## Beatwalls Wiki
+# Beatwalls Wiki
 
-### What this Program does
+### Structure of this Wiki
 
-This is a program, to make working with cool walls easier. 
+This page is a good introduction in the program. After Reading this check out the [examples,](https://github.com/spookyGh0st/beatwalls/wiki/Examples) [Default WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Default-WallStructures) and [Special WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Special-WallStuctures)
 
 ### A WallStructure 
 
