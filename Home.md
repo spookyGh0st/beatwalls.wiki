@@ -55,11 +55,10 @@ If you want to fine tune the walls you can do so by adjusting the Parameters of 
 
 ` $duration $wallHeight $startHeight $startRow $width $startTime`
 
-### The Units
+For most changes, it is propably the best, to just change the Wall in the BeatwallAsset file and not in the Parameters, since that can get confusing pretty quickly. The complete List is now 
+`/bw $name $scale $repeatCount $repeatGap $duration $wallHeight $startHeight $startRow $width $startTime`
 
-Each Obstacle consist of the Parameters above.
-
-### The BeatwallAsset File
+## The BeatwallAsset file
 
 The Asset File is the File, where most of the CustomWallStructures are saved! You are invited to look into it, change it and add new structures.
 
