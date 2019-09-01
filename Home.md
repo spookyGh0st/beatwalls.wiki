@@ -4,7 +4,7 @@
 
 This page is a good introduction in the program. After Reading this check out the [examples,](https://github.com/spookyGh0st/beatwalls/wiki/Examples) [Default WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Default-WallStructures) and [Special WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Special-WallStuctures)
 
-##The Program
+## The Program
 
 The goal of the Beatwalls Program is to make working with mapping extension walls easier and enable everyone to use cool Walls in their Maps. It is designed to be used easily with good defaults, but still enables lots of options for interested Users.
 
