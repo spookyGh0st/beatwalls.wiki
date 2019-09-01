@@ -31,11 +31,27 @@ represents this Wall:
 
 ## Usage
 
-To add a WallStructure at a specific Beat, you have to add a bookmark at the beat, either with a Map Editor or by JSON-editing. Y
+To add a WallStructure at a specific Beat, you have to add a bookmark at the beat, either with a Map Editor or by JSON-editing, which contains `/bw $name`, where $name is the name of your Wallstructure.
+
+![](https://i.imgur.com/Pg8H6im.png)
+
+After Setting up your bookmarks, you need to run the program on the song folder (just drag the folder in the beatwalls.exe)
+
+### Options
+
+You probably don't want your cool Walls to be only one beat long and only once. That why you can use Options behind the name, to customize the walls. 
+
+- **Scale:** scales the whole structure on the duration. Lets take our Floor, which has a default Duration of 1 and a startTime of 0. If you use `/bw floor 2` it will change the duration to 2 leave the startTime at 0. So now you have a floor with a duration of 2. For Structures which only use one Wall, this is kind of unnesecary, but imagine for a Line of Walls. By Scaling it, and not just increasing the duration, you make sure the duration of each wall still fits in the Line. **default: 1**
+
+- **RepeatCount:** How often you want to repeat your Structure after your initial Structure. With our good old floor, we can use `/bw floor 1 3` To create 4 (1 + 3 repeats) Walls behind each other. So now we got a floor with a total duration of 4 which consist of 4 1-duration walls. **default: 0**
+
+- **RepeatGap** Lets say you only want your precious floor to appear every second Beat. The RepeatGap controls, how far the gap between the repeats is. With `/bw floor 1 3 2` You will have a gap of one beat between each floor. But careful! It is affected by the scale, so with a scale of 2 the Gap will be 2 beats wide **default: 1**
+
+Our finale wall with `/bw floor 1 3 2` now looks like this (enter video here)
 
 ### Parameters
 
-If you want to fine tune the walls you can do so by adjusting the Parameters of the Pattern. Each Value will get added to every wall in the pattern. This is done before Scale and Repeat cound are added. The Parameters are as follows:
+If you want to fine tune the walls you can do so by adjusting the Parameters of the Pattern. Each Value will get added to every wall in the pattern. This is done before Scale and Repeat count are applied. The Parameters are as follows:
 
 ` $duration $wallHeight $startHeight $startRow $width $startTime`
 
