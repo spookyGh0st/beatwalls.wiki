@@ -12,7 +12,7 @@ A WallStructure is a collection of Walls. Bundling them together allows one to s
 
 To make working with Walls easier, I introduce to you a new [standard](https://xkcd.com/927) of Values, which define a wall. It defines 1 = one line Index and the center = 0. Everything else scales accordingly.
 
-![Something like this](https://imgur.com/Uz7aIDg)
+![something like this](https://i.imgur.com/Uz7aIDg.png)
 
 An example floor Wall: 
 
@@ -25,24 +25,19 @@ An example floor Wall:
     "startTime": 0.0
 }`
 
-creates this Wall: 
+represents this Wall: 
 
+![](https://i.imgur.com/VFZOHGq.jpg)
+
+## Usage
+
+To add a WallStructure at a specific Beat, you have to add a bookmark at the beat, either with a Map Editor or by JSON-editing. Y
 
 ### Parameters
 
-If you want to finetune the walls you can do so by adjusting the Parameters of the Pattern. Each Value will get added to every wall in the pattern. This is done before Scale and Repeat cound are added. The Parameters are as follows:
+If you want to fine tune the walls you can do so by adjusting the Parameters of the Pattern. Each Value will get added to every wall in the pattern. This is done before Scale and Repeat cound are added. The Parameters are as follows:
 
-- duration: The duration of each Wall in beats. 1 = 1 beat long wall. Most Default 
-
-- wallHeight: height of each wall.
-
-- startHeight: StartHeight of each wall
-
-- startRow: How many blocks a wall will be shifted.  __IMPORTANT:__ 0 is the Center (so original 0 would be -2)
-
-- width: The width of each wall
-
-- startTime: The Time the block begins in Beats - should usually be 0
+` $duration $wallHeight $startHeight $startRow $width $startTime`
 
 ### The Units
 
