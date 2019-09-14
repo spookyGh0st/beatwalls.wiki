@@ -16,7 +16,7 @@ A WallStructure is a collection of Walls. Bundling them together allows one to s
 
 To make working with Walls easier, I introduce to you a new [standard](https://xkcd.com/927) of Values, which define a wall. It defines 1 = one line Index and the center = 0. Everything else scales accordingly.
 
-![something like this](https://i.imgur.com/Uz7aIDg.png)
+![something like this](https://i.imgur.com/Uz7aIDg.png=100x100 )
 
 An example floor Wall: 
 
@@ -53,7 +53,7 @@ You probably don't want your cool Walls to be only one beat long and only once. 
 
 Our finale wall with `/bw floor 1 3 2` now looks like this 
 
-![looks cool, doesn't it?](https://media.giphy.com/media/kEblpjskSFXj1iV9yX/giphy.gif)
+![looks cool, doesn't it?](https://media.giphy.com/media/kEblpjskSFXj1iV9yX/giphy.gif )
 
 
 ### Parameters
@@ -73,7 +73,7 @@ Example!: lets use our previous wall and change some values
 
 Whe changed the duration of the wall to 1.5, added 1 to the hight, etc...
 
-![not really a floor anymore](https://media.giphy.com/media/VDHIiQWpPOXdIptTPQ/giphy.gif) 
+![not really a floor anymore](https://media.giphy.com/media/VDHIiQWpPOXdIptTPQ/giphy.gif ) 
 
 ## The BeatwallAsset file
 
