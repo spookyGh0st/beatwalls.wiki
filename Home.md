@@ -51,7 +51,10 @@ You probably don't want your cool Walls to be only one beat long and only once. 
 
 - **RepeatGap** Lets say you only want your precious floor to appear every second Beat. The RepeatGap controls, how far the gap between the repeats is. With `/bw floor 1 3 2` You will have a gap of one beat between each floor. But careful! It is affected by the scale, so with a scale of 2 the Gap will be 2 beats wide **default: 1**
 
-Our finale wall with `/bw floor 1 3 2` now looks like this (enter video here)
+Our finale wall with `/bw floor 1 3 2` now looks like this 
+
+![looks cool, doesn't it?](https://media.giphy.com/media/kEblpjskSFXj1iV9yX/giphy.gif)
+
 
 ### Parameters
 
@@ -62,16 +65,40 @@ If you want to fine tune the walls you can do so by adjusting the Parameters of 
 For most changes, it is propably the best, to just change the Wall in the BeatwallAsset file and not in the Parameters, since that can get confusing pretty quickly. The complete List is now 
 `/bw $name $scale $repeatCount $repeatGap $duration $wallHeight $startHeight $startRow $width $startTime`
 
+and I dont think thats very readable:
+
+Example!: lets use our previous wall and change some values
+
+` /bw floor 1 3 2 0.5 1 1 -2 -1 0 `
+
+Whe changed the duration of the wall to 1.5, added 1 to the hight, etc...
+
+![not really a floor anymore](https://media.giphy.com/media/VDHIiQWpPOXdIptTPQ/giphy.gif) 
+
 ## The BeatwallAsset file
 
-The Asset File is the File, where most of the CustomWallStructures are saved! You are invited to look into it, change it and add new structures.
+The Asset File is the File, where most of the CustomWallStructures are saved! You are invited to look into it, change it and add new structures. Wallstructures there are saved in json mode. An example Wall:
+
+```
+    {
+      "name": "Floor",
+      "mirror": false,
+      "WallList": [
+        {
+          "duration": 1.0,
+          "height": 0,
+          "startHeight": 0.0,
+          "startRow": -2.0,
+          "width": 4.0,
+          "startTime": 0.0
+        }
+      ]
+    }
+```
 
 If you create Some cool new structures, please send me, so I can add them to the default asset file!
 
-### special WallStructures
+### where to go
+After Reading this check out the [examples,](https://github.com/spookyGh0st/beatwalls/wiki/Examples) [Default WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Default-WallStructures) and [Special WallStructures](https://github.com/spookyGh0st/beatwalls/wiki/Special-WallStuctures) to get an overview on the alreay shipped Structures.
 
-some Special WallStructures have can have options that are not covered by the default Parameters. to use them put them in
 
-`/bw $name -- specialOptions -- $scale $repeatCount ...` 
-
-note that You need to have them at the beginning. They can enable more advanced WallStructures like RandomLines and soon text.
