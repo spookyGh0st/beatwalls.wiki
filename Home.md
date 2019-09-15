@@ -99,5 +99,14 @@ The Asset File is the File, where most of the CustomWallStructures are saved! Yo
     }
 ```
 
+### adding Structures to the Asset File
+
+You can add your own Wallstructures to the Asset file and then use them like any other Wall. **You even can add already existing Walls to the Asset File** To Do that:
+
+1. copy the array of _obstacles into a new file
+1. adjust the startTime values, you probably want them 0, if they should appear at the time of the bookmark
+1. save the file as $yourcoolName.oldAsset
+1. drag the file into the beatwalls.exe, it should give you message that it added the Structure.
+
 If you create Some cool new structures, please send me, so I can add them to the default asset file!
 
