@@ -60,17 +60,20 @@ Our finale wall with `/bw floor 1 3 2` now looks like this
 
 If you want to fine tune the walls you can do so by adjusting the Parameters of the Pattern. Each Value will get added to every wall in the pattern. This is done before Scale and Repeat count are applied. The Parameters are as follows:
 
-` $duration $wallHeight $startHeight $startRow $width $startTime`
+` $startRow $duration $width $wallHeight $wallStartHeight $startTime`
 
 For most changes, it is propably the best, to just change the Wall in the BeatwallAsset file and not in the Parameters, since that can get confusing pretty quickly. The complete List is now 
-`/bw $name $scale $repeatCount $repeatGap $duration $wallHeight $startHeight $startRow $width $startTime`
+`/bw $name $scale $repeatCount $repeatGap $startRow $duration $width $wallHeight $wallStartHeight $startTime`
 
 and I dont think thats very readable:
 
 Example!: lets use our previous wall and change some values
 
+### currently wrong values dont reflect the wall
+
 ` /bw floor 1 3 2 0.5 1 1 -2 -1 0 `
 
+Remember! the default duration was 1, the default height was 0, etc.. By apllying these parameters we are just adding this values to our given ones
 Whe changed the duration of the wall to 1.5, added 1 to the hight, etc...
 
 ![not really a floor anymore](https://media.giphy.com/media/VDHIiQWpPOXdIptTPQ/giphy.gif ) 
