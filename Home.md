@@ -35,11 +35,12 @@ represents this Wall:
 
 ## Usage
 
-To add a WallStructure at a specific Beat, you have to add a bookmark at the beat, either with a Map Editor or by JSON-editing, which contains `/bw $name`, where $name is the name of your Wallstructure.
+Lets go and try setting up our first Walls. 
+To add a WallStructure at a specific Beat, you have to add a bookmark at the beat, either with a Map Editor or by JSON-editing, which contains `/bw $name`, where $name is the name of your Wallstructure. Take any song you want (prefferably with no prexisting walls, since it will delete those) and add the following bookmark:
 
 ![](https://i.imgur.com/Pg8H6im.png)
 
-After Setting up your bookmarks, you need to run the program on the song folder (just drag the folder in the beatwalls.exe)
+Now we need to run the program. To do so just take you **whole** song folder and drag it into the exe. You will have to confirm the settings, and off you go. If everything goes right you should be able to go into beatsaber and see your beautifull floor now.
 
 ### Options
 
