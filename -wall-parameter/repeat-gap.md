@@ -2,7 +2,7 @@
 
 # repeatGap
 
-`val repeatGap: <ERROR CLASS>`
+
 
 If repeat is set, this changes the created Gap. default: 1.0
 

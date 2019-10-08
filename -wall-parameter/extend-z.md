@@ -2,7 +2,7 @@
 
 # extendZ
 
-`val extendZ: <ERROR CLASS>`
+
 
 extends all values to Z value
 

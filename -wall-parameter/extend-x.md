@@ -2,7 +2,7 @@
 
 # extendX
 
-`val extendX: <ERROR CLASS>`
+
 
 extends all values to x value
 

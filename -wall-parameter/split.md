@@ -2,7 +2,7 @@
 
 # split
 
-`val split: <ERROR CLASS>`
+
 
 splitts the wall to the given amount
 

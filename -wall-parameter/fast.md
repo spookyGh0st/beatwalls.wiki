@@ -2,7 +2,7 @@
 
 # fast
 
-`val fast: <ERROR CLASS>`
+
 
 changes the Wall to a fast Wall
 

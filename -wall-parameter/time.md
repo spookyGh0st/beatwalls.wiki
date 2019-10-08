@@ -2,7 +2,7 @@
 
 # time
 
-`val time: <ERROR CLASS>`
+
 
 If this is set, this Times the Structure by moving it forward according to the njsoffset.
 

@@ -2,7 +2,7 @@
 
 # beat
 
-`val beat: <ERROR CLASS>`
+
 
 The beat offset moves the structure forwards/backwards, leave empty
 

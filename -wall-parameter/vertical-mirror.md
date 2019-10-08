@@ -2,7 +2,7 @@
 
 # verticalMirror
 
-`val verticalMirror: <ERROR CLASS>`
+
 
 mirrors the wallstructur horizontal on y=2
 

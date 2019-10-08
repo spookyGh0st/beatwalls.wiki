@@ -2,7 +2,7 @@
 
 # verticalScale
 
-`val verticalScale: <ERROR CLASS>`
+
 
 scales all walls horizontally. use with -S. default: 1
 

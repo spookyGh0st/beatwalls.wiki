@@ -2,7 +2,7 @@
 
 # extendY
 
-`val extendY: <ERROR CLASS>`
+
 
 extends all values to y value
 

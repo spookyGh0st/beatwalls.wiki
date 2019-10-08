@@ -2,7 +2,7 @@
 
 # fuckUp
 
-`val fuckUp: <ERROR CLASS>`
+
 
 fucks up the wall
 

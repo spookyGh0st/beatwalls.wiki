@@ -2,7 +2,7 @@
 
 # hyper
 
-`val hyper: <ERROR CLASS>`
+
 
 changes the Wall to a hyper Wall
 
