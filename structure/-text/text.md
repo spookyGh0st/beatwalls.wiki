@@ -1,4 +1,4 @@
-[structure](../index.md) / [Text](index.md) / [text](./text.md)
+[structure](../SpecialWallStructures.md) / [Text](index.md) / [text](./text.md)
 
 # text
 

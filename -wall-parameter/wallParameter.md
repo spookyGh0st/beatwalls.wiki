@@ -1,4 +1,4 @@
- [WallParameter](./index.md)
+ [WallParameter](wallParameter.md)
 
 # WallParameter
 

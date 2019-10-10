@@ -1,4 +1,4 @@
-[structure](../index.md) / [Line](index.md) / [startPoint](./start-point.md)
+[structure](../SpecialWallStructures.md) / [Line](index.md) / [startPoint](./start-point.md)
 
 # startPoint
 

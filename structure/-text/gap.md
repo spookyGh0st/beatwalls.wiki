@@ -1,4 +1,4 @@
-[structure](../index.md) / [Text](index.md) / [gap](./gap.md)
+[structure](../SpecialWallStructures.md) / [Text](index.md) / [gap](./gap.md)
 
 # gap
 

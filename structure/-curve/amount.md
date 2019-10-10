@@ -1,4 +1,4 @@
-[structure](../index.md) / [Curve](index.md) / [amount](./amount.md)
+[structure](../SpecialWallStructures.md) / [Curve](index.md) / [amount](./amount.md)
 
 # amount
 

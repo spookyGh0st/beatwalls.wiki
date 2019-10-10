@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [repeatGap](./repeat-gap.md)
+ [WallParameter](wallParameter.md) / [repeatGap](./repeat-gap.md)
 
 # repeatGap
 

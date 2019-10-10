@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [fast](./fast.md)
+ [WallParameter](wallParameter.md) / [fast](./fast.md)
 
 # fast
 

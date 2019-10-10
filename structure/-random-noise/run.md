@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomNoise](index.md) / [run](./run.md)
+[structure](../SpecialWallStructures.md) / [RandomNoise](index.md) / [run](./run.md)
 
 # run
 

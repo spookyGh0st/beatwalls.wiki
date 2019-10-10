@@ -1,4 +1,4 @@
-[structure](../index.md) / [CyanLine](index.md) / [length](./length.md)
+[structure](../SpecialWallStructures.md) / [CyanLine](index.md) / [length](./length.md)
 
 # length
 

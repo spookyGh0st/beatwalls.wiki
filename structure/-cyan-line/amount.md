@@ -1,4 +1,4 @@
-[structure](../index.md) / [CyanLine](index.md) / [amount](./amount.md)
+[structure](../SpecialWallStructures.md) / [CyanLine](index.md) / [amount](./amount.md)
 
 # amount
 

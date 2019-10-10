@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomBox](index.md) / [wallsPerTick](./walls-per-tick.md)
+[structure](../SpecialWallStructures.md) / [RandomBox](index.md) / [wallsPerTick](./walls-per-tick.md)
 
 # wallsPerTick
 

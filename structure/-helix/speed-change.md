@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [speedChange](./speed-change.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [speedChange](./speed-change.md)
 
 # speedChange
 

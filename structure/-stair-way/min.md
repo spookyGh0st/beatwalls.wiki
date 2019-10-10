@@ -1,4 +1,4 @@
-[structure](../index.md) / [StairWay](index.md) / [min](./min.md)
+[structure](../SpecialWallStructures.md) / [StairWay](index.md) / [min](./min.md)
 
 # min
 

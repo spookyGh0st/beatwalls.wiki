@@ -1,4 +1,4 @@
-[structure](../index.md) / [SideWave](./index.md)
+[structure](../SpecialWallStructures.md) / [SideWave](./index.md)
 
 # SideWave
 

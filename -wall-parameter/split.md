@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [split](./split.md)
+ [WallParameter](wallParameter.md) / [split](./split.md)
 
 # split
 

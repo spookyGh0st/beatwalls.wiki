@@ -1,4 +1,4 @@
-[structure](../index.md) / [StairWay](index.md) / [run](./run.md)
+[structure](../SpecialWallStructures.md) / [StairWay](index.md) / [run](./run.md)
 
 # run
 

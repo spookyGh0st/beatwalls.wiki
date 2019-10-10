@@ -1,4 +1,4 @@
-[structure](../index.md) / [Curve](index.md) / [run](./run.md)
+[structure](../SpecialWallStructures.md) / [Curve](index.md) / [run](./run.md)
 
 # run
 

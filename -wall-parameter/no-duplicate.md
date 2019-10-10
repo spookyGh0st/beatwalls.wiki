@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [noDuplicate](./no-duplicate.md)
+ [WallParameter](wallParameter.md) / [noDuplicate](./no-duplicate.md)
 
 # noDuplicate
 

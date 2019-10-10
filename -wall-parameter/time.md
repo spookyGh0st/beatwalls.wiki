@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [time](./time.md)
+ [WallParameter](wallParameter.md) / [time](./time.md)
 
 # time
 

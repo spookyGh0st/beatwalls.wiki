@@ -1,4 +1,4 @@
-[structure](../index.md) / [Curve](index.md) / [endPoint](./end-point.md)
+[structure](../SpecialWallStructures.md) / [Curve](index.md) / [endPoint](./end-point.md)
 
 # endPoint
 

@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [heightOffset](./height-offset.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [heightOffset](./height-offset.md)
 
 # heightOffset
 

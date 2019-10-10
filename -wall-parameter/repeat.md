@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [repeat](./repeat.md)
+ [WallParameter](wallParameter.md) / [repeat](./repeat.md)
 
 # repeat
 

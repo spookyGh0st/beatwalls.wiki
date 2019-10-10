@@ -1,4 +1,4 @@
-[structure](./index.md)
+[structure](SpecialWallStructures.md)
 
 ## Package structure
 

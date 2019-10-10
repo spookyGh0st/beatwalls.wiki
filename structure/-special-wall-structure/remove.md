@@ -1,4 +1,4 @@
-[structure](../index.md) / [SpecialWallStructure](index.md) / [remove](./remove.md)
+[structure](../SpecialWallStructures.md) / [SpecialWallStructure](index.md) / [remove](./remove.md)
 
 # remove
 

@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [fineTuning](./fine-tuning.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [fineTuning](./fine-tuning.md)
 
 # fineTuning
 

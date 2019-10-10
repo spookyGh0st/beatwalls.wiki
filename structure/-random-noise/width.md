@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomNoise](index.md) / [width](./width.md)
+[structure](../SpecialWallStructures.md) / [RandomNoise](index.md) / [width](./width.md)
 
 # width
 

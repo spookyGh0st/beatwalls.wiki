@@ -1,4 +1,4 @@
-[structure](../index.md) / [SpecialWallStructure](index.md) / [name](./name.md)
+[structure](../SpecialWallStructures.md) / [SpecialWallStructure](index.md) / [name](./name.md)
 
 # name
 

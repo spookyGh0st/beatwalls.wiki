@@ -1,4 +1,4 @@
-[structure](../index.md) / [Line](index.md) / [endPoint](./end-point.md)
+[structure](../SpecialWallStructures.md) / [Line](index.md) / [endPoint](./end-point.md)
 
 # endPoint
 

@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [extendY](./extend-y.md)
+ [WallParameter](wallParameter.md) / [extendY](./extend-y.md)
 
 # extendY
 

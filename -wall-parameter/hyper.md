@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [hyper](./hyper.md)
+ [WallParameter](wallParameter.md) / [hyper](./hyper.md)
 
 # hyper
 

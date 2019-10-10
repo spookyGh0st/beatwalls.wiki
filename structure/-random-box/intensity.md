@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomBox](index.md) / [intensity](./intensity.md)
+[structure](../SpecialWallStructures.md) / [RandomBox](index.md) / [intensity](./intensity.md)
 
 # intensity
 

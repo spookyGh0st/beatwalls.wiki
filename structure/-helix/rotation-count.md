@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [rotationCount](./rotation-count.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [rotationCount](./rotation-count.md)
 
 # rotationCount
 

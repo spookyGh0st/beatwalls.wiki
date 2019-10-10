@@ -1,4 +1,4 @@
-[structure](../index.md) / [Curve](index.md) / [firstHandler](./first-handler.md)
+[structure](../SpecialWallStructures.md) / [Curve](index.md) / [firstHandler](./first-handler.md)
 
 # firstHandler
 

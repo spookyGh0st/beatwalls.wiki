@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [reverse](./reverse.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [reverse](./reverse.md)
 
 # reverse
 

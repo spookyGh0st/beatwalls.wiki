@@ -1,4 +1,4 @@
-[structure](../index.md) / [CyanLine](index.md) / [degree](./degree.md)
+[structure](../SpecialWallStructures.md) / [CyanLine](index.md) / [degree](./degree.md)
 
 # degree
 

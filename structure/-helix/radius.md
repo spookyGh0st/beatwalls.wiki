@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [radius](./radius.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [radius](./radius.md)
 
 # radius
 

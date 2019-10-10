@@ -1,4 +1,4 @@
-[structure](../index.md) / [CyanLine](index.md) / [centerY](./center-y.md)
+[structure](../SpecialWallStructures.md) / [CyanLine](index.md) / [centerY](./center-y.md)
 
 # centerY
 

@@ -1,4 +1,4 @@
-[structure](../index.md) / [Helix](index.md) / [run](./run.md)
+[structure](../SpecialWallStructures.md) / [Helix](index.md) / [run](./run.md)
 
 # run
 

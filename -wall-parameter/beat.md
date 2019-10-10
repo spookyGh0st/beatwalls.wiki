@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [beat](./beat.md)
+ [WallParameter](wallParameter.md) / [beat](./beat.md)
 
 # beat
 

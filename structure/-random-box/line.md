@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomBox](index.md) / [line](./line.md)
+[structure](../SpecialWallStructures.md) / [RandomBox](index.md) / [line](./line.md)
 
 # line
 

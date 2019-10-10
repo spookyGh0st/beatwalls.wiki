@@ -1,4 +1,4 @@
-[structure](../index.md) / [SideWave](index.md) / [amount](./amount.md)
+[structure](../SpecialWallStructures.md) / [SideWave](index.md) / [amount](./amount.md)
 
 # amount
 

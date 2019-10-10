@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomBox](index.md) / [tickAmount](./tick-amount.md)
+[structure](../SpecialWallStructures.md) / [RandomBox](index.md) / [tickAmount](./tick-amount.md)
 
 # tickAmount
 

@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [fuckUp](./fuck-up.md)
+ [WallParameter](wallParameter.md) / [fuckUp](./fuck-up.md)
 
 # fuckUp
 

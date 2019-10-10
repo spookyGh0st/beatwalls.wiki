@@ -1,4 +1,4 @@
-[structure](../index.md) / [Text](index.md) / [center](./center.md)
+[structure](../SpecialWallStructures.md) / [Text](index.md) / [center](./center.md)
 
 # center
 

@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [verticalMirror](./vertical-mirror.md)
+ [WallParameter](wallParameter.md) / [verticalMirror](./vertical-mirror.md)
 
 # verticalMirror
 

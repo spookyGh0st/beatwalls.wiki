@@ -1,4 +1,4 @@
- [WallParameter](index.md) / [verticalScale](./vertical-scale.md)
+ [WallParameter](wallParameter.md) / [verticalScale](./vertical-scale.md)
 
 # verticalScale
 

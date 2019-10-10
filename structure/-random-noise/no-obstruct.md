@@ -1,4 +1,4 @@
-[structure](../index.md) / [RandomNoise](index.md) / [noObstruct](./no-obstruct.md)
+[structure](../SpecialWallStructures.md) / [RandomNoise](index.md) / [noObstruct](./no-obstruct.md)
 
 # noObstruct
 
